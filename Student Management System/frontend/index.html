@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <p class="eyebrow">BEGINNER PROJECT</p>
+        <h1>Student Management</h1>
+        <p class="muted">Add student details and calculate the result.</p>
+      </div>
+      <div class="logo">SMS</div>
+    </header>
+
+    <section class="panel">
+      <h2>Student details</h2>
+      <form id="studentForm">
+        <label>Student name
+          <input id="name" type="text" placeholder="Enter student name" required>
+        </label>
+        <label>Roll number
+          <input id="roll" type="number" min="1" placeholder="Enter roll number" required>
+        </label>
+        <div class="marks">
+          <label>Subject 1
+            <input id="subject1" type="number" min="0" max="100" placeholder="0–100" required>
+          </label>
+          <label>Subject 2
+            <input id="subject2" type="number" min="0" max="100" placeholder="0–100" required>
+          </label>
+          <label>Subject 3
+            <input id="subject3" type="number" min="0" max="100" placeholder="0–100" required>
+          </label>
+        </div>
+        <button type="submit">Save student & calculate</button>
+      </form>
+      <p id="message" class="message" aria-live="polite"></p>
+    </section>
+
+    <section class="panel">
+      <div class="result-title">
+        <h2>Student result</h2>
+        <span id="status" class="status">No result yet</span>
+      </div>
+      <div class="stats">
+        <div><span>Total marks</span><strong id="total">—</strong></div>
+        <div><span>Percentage</span><strong id="percentage">—</strong></div>
+        <div><span>Roll number</span><strong id="resultRoll">—</strong></div>
+      </div>
+      <p id="summary" class="muted">Saved student information will appear here.</p>
+    </section>
+    <footer>HTML · CSS · JavaScript beginner frontend</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

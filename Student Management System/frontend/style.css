@@ -1,0 +1,45 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; padding: 42px 18px;
+  background: #0b1220; color: #edf3ff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.container { width: min(760px, 100%); margin: auto; }
+header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 26px; }
+.eyebrow { color: #8abaff; font-size: 11px; letter-spacing: 2px; font-weight: bold; }
+h1 { margin: 8px 0; font-size: clamp(28px, 5vw, 40px); }
+h2 { margin: 0 0 20px; font-size: 19px; }
+.muted { color: #9aaac2; line-height: 1.6; }
+.logo {
+  width: 58px; height: 58px; border-radius: 18px; display: grid;
+  place-items: center; background: #172b49; color: #9cc8ff; font-weight: bold;
+}
+.panel {
+  background: #121e30; border: 1px solid #26364d; border-radius: 18px;
+  padding: 24px; margin: 18px 0;
+}
+form { display: grid; gap: 16px; }
+label { display: grid; gap: 8px; color: #c9d5e6; font-size: 14px; }
+input {
+  width: 100%; padding: 13px 14px; border-radius: 10px;
+  border: 1px solid #344761; background: #0c1727; color: white; font-size: 15px;
+}
+input:focus { outline: 2px solid #6daeff; border-color: transparent; }
+.marks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+button {
+  border: 0; border-radius: 10px; padding: 14px; background: #79b4ff;
+  color: #081321; font-size: 15px; font-weight: bold; cursor: pointer;
+}
+button:hover { background: #9ac7ff; }
+.message { min-height: 18px; color: #9fc8ff; }
+.result-title { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.status { color: #9aaac2; font-size: 13px; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.stats div { background: #0c1727; padding: 16px; border-radius: 12px; }
+.stats span { display: block; color: #9aaac2; font-size: 12px; margin-bottom: 9px; }
+.stats strong { font-size: 20px; }
+footer { text-align: center; color: #71829b; font-size: 12px; padding: 12px; }
+@media (max-width: 560px) {
+  .marks, .stats { grid-template-columns: 1fr; }
+  .panel { padding: 18px; }
+}
